@@ -19,6 +19,10 @@ No cloud, no accounts, no per-minute billing. Your audio never leaves the machin
 | CLI                 | `scribe transcribe meeting.mp3 --diarize -f srt`                                                                                               |
 | Exports             | TXT, SRT, VTT, JSON, Markdown                                                                                                                  |
 
+## Roadmap
+
+Planned and known work is tracked in [BACKLOG.md](BACKLOG.md), ordered by impact.
+
 ## Requirements
 
 - NVIDIA GPU with CUDA support (tested on an RTX 3060 Ti, 8 GB VRAM). CPU works but is slow.
